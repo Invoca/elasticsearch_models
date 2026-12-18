@@ -430,3 +430,8 @@ class DummyElasticSearchModel < ElasticsearchModels::Base
   end
 end
 ```
+
+## Releasing
+
+Releases are published by CI. To release a new version, bump the version in a pull request (a CHANGELOG entry is optional), then merge it to `master`.
+The Buildkite release step builds the gem, pushes it to Gemfury and tags the commit `v<version>`. If that tag already exists, the step does nothing. Do not run `rake release` locally.
